@@ -104,3 +104,14 @@ footer{border-top:1px solid var(--line);padding:36px 24px;color:var(--muted);fon
 .hero{display:flex;flex-direction:column}
 .hero-grid{order:1;padding:64px 24px 24px}.hero .inner{max-width:none}
 .hero-art{order:2;position:relative;width:100%;max-width:none;height:auto;-webkit-mask-image:linear-gradient(180deg,transparent,#000 25%);mask-image:linear-gradient(180deg,transparent,#000 25%)}}
+
+.brand img{height:40px;width:auto}
+
+/* hero art with SVG logo */
+.hero-art{position:absolute;right:0;top:0;height:100%;width:64%;-webkit-mask-image:linear-gradient(90deg,transparent,#000 24%);mask-image:linear-gradient(90deg,transparent,#000 24%);pointer-events:none}
+.hero-bg{width:100%;height:100%;object-fit:cover;object-position:right center;display:block}
+.hero-logo{position:absolute;right:9%;top:50%;transform:translateY(-50%);width:clamp(200px,26%,330px);display:grid;gap:8%}
+.hero-logo img{width:100%;height:auto;display:block}
+@media (max-width:900px){
+.hero-art{position:relative;order:2;width:100%;height:auto;aspect-ratio:1048/512;-webkit-mask-image:linear-gradient(180deg,transparent,#000 25%);mask-image:linear-gradient(180deg,transparent,#000 25%)}
+.hero-bg{height:100%}.hero-logo{right:50%;transform:translate(50%,-50%);width:min(230px,52%)}}
