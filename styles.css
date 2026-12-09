@@ -115,3 +115,6 @@ footer{border-top:1px solid var(--line);padding:36px 24px;color:var(--muted);fon
 @media (max-width:900px){
 .hero-art{position:relative;order:2;width:100%;height:auto;aspect-ratio:1048/512;-webkit-mask-image:linear-gradient(180deg,transparent,#000 25%);mask-image:linear-gradient(180deg,transparent,#000 25%)}
 .hero-bg{height:100%}.hero-logo{right:50%;transform:translate(50%,-50%);width:min(230px,52%)}}
+
+.prose{max-width:720px}.prose p{margin:0 0 18px;color:var(--muted);font-size:17px}
+.stat{font-size:40px;font-weight:800;line-height:1.1;color:var(--teal);margin-bottom:6px}
