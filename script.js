@@ -6,3 +6,13 @@ if(f)f.addEventListener('submit',async e=>{
   try{const r=await fetch(f.action,{method:'POST',body:new FormData(f),headers:{Accept:'application/json'}});
     if(r.ok){f.reset();msg.textContent='Thanks. We will reply within one business day.'}else throw 0}
   catch{msg.textContent='Something went wrong. Please email us directly.'}});
+
+const radios=document.querySelectorAll('input[name=type]');
+if(radios.length){
+  const want=new URLSearchParams(location.search).get('type')==='demo'?'Live Demo':'Agent Audit';
+  radios.forEach(r=>{r.checked=r.value===want});
+  const upd=()=>{const v=document.querySelector('input[name=type]:checked').value;
+    document.getElementById('submit-btn').textContent=v==='Live Demo'?'Request a Demo':'Book an Agent Audit';
+    document.getElementById('subject').value='New '+v+' request'};
+  radios.forEach(r=>r.addEventListener('change',upd));upd();
+}

@@ -134,3 +134,17 @@ summary::-webkit-details-marker{display:none}
 summary::after{content:"+";float:right;color:var(--teal);font-size:20px;line-height:1}
 details[open] summary::after{content:"\2013"}
 details p{margin:0;padding:0 20px 18px;color:var(--muted)}
+
+.kicker{display:block;margin-bottom:10px;color:var(--teal);font-size:12px;font-weight:700;letter-spacing:.06em;text-transform:uppercase}
+fieldset.choice{border:0;padding:0;margin:0;display:grid;grid-template-columns:1fr 1fr;gap:12px}
+fieldset.choice legend{padding:0;margin-bottom:8px;font-size:14px;font-weight:600}
+label.opt{display:flex;flex-direction:row;gap:10px;align-items:flex-start;border:1px solid var(--line);border-radius:10px;padding:12px 14px;cursor:pointer}
+label.opt:has(input:checked){border-color:var(--teal);background:rgba(25,211,197,.08)}
+label.opt input{width:auto;margin-top:3px;accent-color:var(--teal)}
+label.opt small{display:block;color:var(--muted);font-weight:400;font-size:13px}
+.demo .card ul{margin:12px 0 0}.demo .card li{margin-bottom:6px}.demo .card b{color:var(--ink)}
+details p{animation:open .25s ease}
+@keyframes open{from{opacity:0;transform:translateY(-4px)}to{opacity:1;transform:none}}
+summary:focus-visible{outline:2px solid var(--teal);outline-offset:2px;border-radius:10px}
+@media (max-width:600px){fieldset.choice{grid-template-columns:1fr}summary{padding:14px 16px}details p{padding:0 16px 16px}.card{padding:20px}.section{padding:56px 0}}
+@media (prefers-reduced-motion:reduce){details p{animation:none}}
