@@ -118,3 +118,7 @@ footer{border-top:1px solid var(--line);padding:36px 24px;color:var(--muted);fon
 
 .prose{max-width:720px}.prose p{margin:0 0 18px;color:var(--muted);font-size:17px}
 .stat{font-size:40px;font-weight:800;line-height:1.1;color:var(--teal);margin-bottom:6px}
+
+.hero h1{font-size:clamp(28px,3.9vw,50px);max-width:17em}
+.hero .sub{margin:0 0 22px;max-width:36em;text-align:left;color:var(--muted);font-size:clamp(15px,1.5vw,18px)}
+.hero .tagline{margin-bottom:30px}
